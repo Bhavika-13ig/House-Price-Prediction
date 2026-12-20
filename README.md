@@ -1,2 +1,2 @@
 # House-Price-Prediction
-House Price Prediction web app using Python and Linear Regression
+House Price Prediction Web App Using Python & Linear Regression
