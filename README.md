@@ -27,9 +27,9 @@ Python, Pandas, Scikit-learn, Matplotlib, HTML/CSS
 
 ## Screenshots
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.png.jpg)
 
-![Predict](predict.png)
+![Predict](predict.png.jpg)
 
 ## How to run
 
